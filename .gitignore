@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/models/*.joblib
+.next/
+node_modules/
+.env
+**/.env
+.env.local
+**/.env.local
+.pytest_cache/

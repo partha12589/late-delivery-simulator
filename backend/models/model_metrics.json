@@ -1,0 +1,172 @@
+{
+  "model_type": "XGBClassifier (Gradient Boosted Trees)",
+  "train_rows": 4800,
+  "test_rows": 1200,
+  "positive_rate_pct": 65.53,
+  "roc_auc": 0.8986,
+  "pr_auc": 0.9431,
+  "accuracy": 0.8275,
+  "precision": 0.8535,
+  "recall": 0.8893,
+  "f1_score": 0.871,
+  "confusion_matrix": {
+    "tn": 294,
+    "fp": 120,
+    "fn": 87,
+    "tp": 699
+  },
+  "roc_curve": [
+    {
+      "fpr": 0.0,
+      "tpr": 0.0
+    },
+    {
+      "fpr": 0.012,
+      "tpr": 0.366
+    },
+    {
+      "fpr": 0.027,
+      "tpr": 0.503
+    },
+    {
+      "fpr": 0.043,
+      "tpr": 0.545
+    },
+    {
+      "fpr": 0.058,
+      "tpr": 0.587
+    },
+    {
+      "fpr": 0.075,
+      "tpr": 0.651
+    },
+    {
+      "fpr": 0.092,
+      "tpr": 0.692
+    },
+    {
+      "fpr": 0.109,
+      "tpr": 0.716
+    },
+    {
+      "fpr": 0.13,
+      "tpr": 0.748
+    },
+    {
+      "fpr": 0.157,
+      "tpr": 0.779
+    },
+    {
+      "fpr": 0.176,
+      "tpr": 0.803
+    },
+    {
+      "fpr": 0.193,
+      "tpr": 0.826
+    },
+    {
+      "fpr": 0.215,
+      "tpr": 0.844
+    },
+    {
+      "fpr": 0.242,
+      "tpr": 0.864
+    },
+    {
+      "fpr": 0.268,
+      "tpr": 0.88
+    },
+    {
+      "fpr": 0.295,
+      "tpr": 0.899
+    },
+    {
+      "fpr": 0.35,
+      "tpr": 0.912
+    },
+    {
+      "fpr": 0.379,
+      "tpr": 0.935
+    },
+    {
+      "fpr": 0.432,
+      "tpr": 0.947
+    },
+    {
+      "fpr": 0.471,
+      "tpr": 0.957
+    },
+    {
+      "fpr": 0.529,
+      "tpr": 0.967
+    },
+    {
+      "fpr": 0.587,
+      "tpr": 0.976
+    },
+    {
+      "fpr": 0.647,
+      "tpr": 0.985
+    },
+    {
+      "fpr": 0.768,
+      "tpr": 0.992
+    },
+    {
+      "fpr": 1.0,
+      "tpr": 1.0
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "shipping_mode",
+      "label": "Shipping Mode",
+      "importance_pct": 54.59
+    },
+    {
+      "feature": "weather_severity",
+      "label": "Weather Severity",
+      "importance_pct": 9.26
+    },
+    {
+      "feature": "carrier",
+      "label": "Carrier Partner",
+      "importance_pct": 7.97
+    },
+    {
+      "feature": "season",
+      "label": "Quarter / Season",
+      "importance_pct": 7.08
+    },
+    {
+      "feature": "product_category",
+      "label": "Product Category",
+      "importance_pct": 6.61
+    },
+    {
+      "feature": "sla_days",
+      "label": "Contracted SLA Window (days)",
+      "importance_pct": 4.27
+    },
+    {
+      "feature": "distance_km",
+      "label": "Route Distance (km)",
+      "importance_pct": 3.49
+    },
+    {
+      "feature": "warehouse_load_pct",
+      "label": "Warehouse Load (%)",
+      "importance_pct": 3.28
+    },
+    {
+      "feature": "order_weight_kg",
+      "label": "Shipment Weight (kg)",
+      "importance_pct": 1.99
+    },
+    {
+      "feature": "order_value_usd",
+      "label": "Order Value ($)",
+      "importance_pct": 1.46
+    }
+  ]
+}

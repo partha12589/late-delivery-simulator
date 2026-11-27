@@ -1,0 +1,41 @@
+order_id,customer_name,origin_hub,destination_city,distance_km,shipping_mode,carrier,warehouse_load_pct,season,weather_severity,product_category,order_weight_kg,sla_days,order_value_usd
+SHP-9001,Apex Cloud Systems,Austin TX Hub,"New York, NY",3450.0,Standard Class,XPO Logistics,91.0,Q4 Peak Holiday,Storm,Enterprise Servers,240.0,3,38500.0
+SHP-9002,JPMorgan Infrastructure,Nashville TN Hub,"Chicago, IL",2890.0,Standard Class,Maersk Regional,87.0,Q3 Back-to-School,Rain/Wind,PowerEdge Storage,185.0,3,29200.0
+SHP-9003,Mayo Clinic IT,Rotterdam EU Hub,"Seattle, WA",4120.0,Second Class,UPS Supply Chain,89.0,Q4 Peak Holiday,Severe,Latitude Laptops,140.0,2,24000.0
+SHP-9004,Texas State University,Singapore APJ Hub,"Frankfurt, DE",2769.0,Second Class,FedEx Freight,67.0,Q2 Spring,Severe,Latitude Laptops,66.0,3,23535.0
+SHP-9005,Siemens Mobility,Austin TX Hub,"London, UK",4731.0,Standard Class,Maersk Regional,56.0,Q2 Spring,Clear,Latitude Laptops,127.0,3,10994.0
+SHP-9006,Barclays Ops,Nashville TN Hub,"Tokyo, JP",1932.0,Standard Class,DHL Global,77.0,Q2 Spring,Rain/Wind,Monitors & Peripherals,98.0,5,28917.0
+SHP-9007,Lockheed Digital,Rotterdam EU Hub,"Toronto, CA",1160.0,Second Class,FedEx Freight,88.0,Q4 Peak Holiday,Rain/Wind,Latitude Laptops,59.0,3,21839.0
+SHP-9008,NTT Data APJ,Singapore APJ Hub,"Dallas, TX",2223.0,First Class,XPO Logistics,44.0,Q1 Winter,Rain/Wind,PowerEdge Storage,134.0,4,34320.0
+SHP-9009,Chevron Core Tech,Austin TX Hub,"New York, NY",2445.0,First Class,DHL Global,82.0,Q4 Peak Holiday,Severe,Enterprise Servers,54.0,2,36278.0
+SHP-9010,Target Supply Corp,Nashville TN Hub,"Chicago, IL",3859.0,Second Class,FedEx Freight,53.0,Q3 Back-to-School,Clear,Networking Gear,22.0,2,30739.0
+SHP-9011,Apex Cloud Systems,Rotterdam EU Hub,"Seattle, WA",3184.0,First Class,FedEx Freight,85.0,Q2 Spring,Clear,Networking Gear,219.0,3,26011.0
+SHP-9012,JPMorgan Infrastructure,Singapore APJ Hub,"Frankfurt, DE",3826.0,Second Class,DHL Global,68.0,Q4 Peak Holiday,Clear,Enterprise Servers,277.0,4,24086.0
+SHP-9013,Mayo Clinic IT,Austin TX Hub,"London, UK",1771.0,Second Class,UPS Supply Chain,75.0,Q3 Back-to-School,Clear,PowerEdge Storage,294.0,3,14134.0
+SHP-9014,Texas State University,Nashville TN Hub,"Tokyo, JP",2154.0,Second Class,FedEx Freight,63.0,Q2 Spring,Clear,Networking Gear,356.0,4,38977.0
+SHP-9015,Siemens Mobility,Rotterdam EU Hub,"Toronto, CA",4131.0,Second Class,Maersk Regional,90.0,Q4 Peak Holiday,Clear,Networking Gear,310.0,3,37551.0
+SHP-9016,Barclays Ops,Singapore APJ Hub,"Dallas, TX",4623.0,Air Freight,FedEx Freight,73.0,Q2 Spring,Clear,Networking Gear,36.0,4,20738.0
+SHP-9017,Lockheed Digital,Austin TX Hub,"New York, NY",2827.0,First Class,UPS Supply Chain,89.0,Q1 Winter,Clear,Enterprise Servers,329.0,4,39381.0
+SHP-9018,NTT Data APJ,Nashville TN Hub,"Chicago, IL",2845.0,Standard Class,DHL Global,80.0,Q1 Winter,Clear,Monitors & Peripherals,167.0,2,10932.0
+SHP-9019,Chevron Core Tech,Rotterdam EU Hub,"Seattle, WA",4245.0,Second Class,UPS Supply Chain,63.0,Q4 Peak Holiday,Severe,PowerEdge Storage,203.0,5,11020.0
+SHP-9020,Target Supply Corp,Singapore APJ Hub,"Frankfurt, DE",515.0,Air Freight,UPS Supply Chain,53.0,Q3 Back-to-School,Clear,Networking Gear,346.0,5,11819.0
+SHP-9021,Apex Cloud Systems,Austin TX Hub,"London, UK",2751.0,First Class,Maersk Regional,77.0,Q3 Back-to-School,Storm,Networking Gear,222.0,5,23728.0
+SHP-9022,JPMorgan Infrastructure,Nashville TN Hub,"Tokyo, JP",4302.0,First Class,FedEx Freight,69.0,Q1 Winter,Rain/Wind,Enterprise Servers,177.0,5,14632.0
+SHP-9023,Mayo Clinic IT,Rotterdam EU Hub,"Toronto, CA",1198.0,Air Freight,DHL Global,55.0,Q3 Back-to-School,Clear,PowerEdge Storage,11.0,2,17528.0
+SHP-9024,Texas State University,Singapore APJ Hub,"Dallas, TX",3753.0,First Class,DHL Global,78.0,Q1 Winter,Rain/Wind,Networking Gear,64.0,2,32716.0
+SHP-9025,Siemens Mobility,Austin TX Hub,"New York, NY",3060.0,Standard Class,XPO Logistics,85.0,Q3 Back-to-School,Clear,Monitors & Peripherals,107.0,4,15097.0
+SHP-9026,Barclays Ops,Nashville TN Hub,"Chicago, IL",4078.0,Second Class,XPO Logistics,61.0,Q4 Peak Holiday,Rain/Wind,Latitude Laptops,308.0,2,29057.0
+SHP-9027,Lockheed Digital,Rotterdam EU Hub,"Seattle, WA",4757.0,Second Class,Maersk Regional,72.0,Q1 Winter,Severe,PowerEdge Storage,125.0,2,30192.0
+SHP-9028,NTT Data APJ,Singapore APJ Hub,"Frankfurt, DE",3069.0,Standard Class,Maersk Regional,50.0,Q1 Winter,Rain/Wind,Networking Gear,186.0,5,20330.0
+SHP-9029,Chevron Core Tech,Austin TX Hub,"London, UK",1286.0,Air Freight,XPO Logistics,80.0,Q4 Peak Holiday,Rain/Wind,PowerEdge Storage,194.0,5,17637.0
+SHP-9030,Target Supply Corp,Nashville TN Hub,"Tokyo, JP",1176.0,Standard Class,DHL Global,63.0,Q2 Spring,Clear,Monitors & Peripherals,265.0,4,28942.0
+SHP-9031,Apex Cloud Systems,Rotterdam EU Hub,"Toronto, CA",4077.0,First Class,DHL Global,95.0,Q1 Winter,Clear,Latitude Laptops,209.0,4,24868.0
+SHP-9032,JPMorgan Infrastructure,Singapore APJ Hub,"Dallas, TX",4714.0,First Class,FedEx Freight,75.0,Q1 Winter,Rain/Wind,PowerEdge Storage,22.0,3,39904.0
+SHP-9033,Mayo Clinic IT,Austin TX Hub,"New York, NY",1869.0,Air Freight,DHL Global,85.0,Q4 Peak Holiday,Rain/Wind,Latitude Laptops,98.0,5,27970.0
+SHP-9034,Texas State University,Nashville TN Hub,"Chicago, IL",3138.0,Second Class,UPS Supply Chain,82.0,Q3 Back-to-School,Clear,Enterprise Servers,174.0,5,32161.0
+SHP-9035,Siemens Mobility,Rotterdam EU Hub,"Seattle, WA",4738.0,Air Freight,Maersk Regional,93.0,Q3 Back-to-School,Rain/Wind,Monitors & Peripherals,203.0,3,8140.0
+SHP-9036,Barclays Ops,Singapore APJ Hub,"Frankfurt, DE",3843.0,Standard Class,XPO Logistics,62.0,Q2 Spring,Clear,Networking Gear,122.0,4,42567.0
+SHP-9037,Lockheed Digital,Austin TX Hub,"London, UK",283.0,Second Class,XPO Logistics,73.0,Q2 Spring,Clear,Latitude Laptops,88.0,5,19203.0
+SHP-9038,NTT Data APJ,Nashville TN Hub,"Tokyo, JP",3045.0,Standard Class,UPS Supply Chain,53.0,Q3 Back-to-School,Storm,Latitude Laptops,221.0,3,24093.0
+SHP-9039,Chevron Core Tech,Rotterdam EU Hub,"Toronto, CA",4612.0,Standard Class,UPS Supply Chain,70.0,Q3 Back-to-School,Clear,PowerEdge Storage,181.0,4,10347.0
+SHP-9040,Target Supply Corp,Singapore APJ Hub,"Dallas, TX",3328.0,Second Class,UPS Supply Chain,75.0,Q1 Winter,Clear,Enterprise Servers,199.0,5,13384.0
